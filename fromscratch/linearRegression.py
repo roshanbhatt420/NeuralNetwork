@@ -10,8 +10,8 @@ class LinearRegression:
     def fit(self, X, y):
         samples, features = X.shape
         self.weights = np.zeros(features)
+    
         self.bias = 0
-
         for _ in range(self.iterations):
             y_pred = np.dot(X, self.weights) + self.bias
 
